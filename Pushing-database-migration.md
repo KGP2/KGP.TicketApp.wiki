@@ -8,7 +8,7 @@ where *MeaningfulMigrationName* is your migration name.
 # Apply migration
 Then, if it succeeds, run:
 
-`dotnet ef migrations add MeaningfulMigrationName--project KGP.TicketApp.Backend`
+`dotnet ef database update --project KGP.TicketApp.Backend`
 
 
 # Install tool
